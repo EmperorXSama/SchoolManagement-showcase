@@ -25,7 +25,7 @@ export function Hero() {
           </svg>
           <span className="relative">made simple</span>
         </span>{' '}
-        for small businesses.
+        for All Size Schools.
       </h1>
       <p className="mx-auto mt-6 max-w-2xl text-lg tracking-tight text-slate-700">
         Most bookkeeping software is accurate, but hard to use. We make the
